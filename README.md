@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jihan-dev.vercel.app/">Portfolio</a> ·
+  <a href="https://jihan-portfolio-theta.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/jihanchowdhury334/">LinkedIn</a> ·
   <a href="https://github.com/JihanChowdhury334">GitHub</a>
 </p>
