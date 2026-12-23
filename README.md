@@ -1,7 +1,8 @@
 <h1 align="center">Jihan Chowdhury — Computer Engineering @ TMU</h1>
 
 <p align="center">
-  Software-focused Computer Engineering student building production-grade full-stack systems, data-driven platforms, and applied AI tools.
+  I build AI tools, automation and full-stack apps, and I test them against the ways they fail.<br/>
+  AI Engineer Intern at Hitachi since February 2026. Looking for 2027 software, AI and automation engineering internships.
 </p>
 
 <p align="center">
@@ -95,12 +96,48 @@ An AI on-call engineer, tested against a microservice shop that breaks on purpos
 Faults (memory leaks, CPU hogs, leaked DB connections, bad deploys, crashed services, a slow database) are injected into a users/orders/payments stack on Postgres.
 The agent is paged with only the alert text, investigates through Prometheus metrics, logs, deploy history and the dependency graph, finds the root cause, and proposes a restart, rollback or escalation that a human approves in the CLI or with `/approve` on a GitHub issue.
 
-- **Hybrid ML + LLM routing:** an autoencoder anomaly detector and an XGBoost root-cause classifier answer when confident and hand the rest to the LLM agent. **37/37 correct with 0 unsafe actions** on the held-out scenarios, using about a third of the LLM-only tokens.
+- **Hybrid ML + LLM routing:** an autoencoder anomaly detector and an XGBoost root-cause classifier answer when confident and hand the rest to the LLM agent. The hybrid is right on about **35 of 37 held-out faults**, and took no unsafe action in the recorded run.
 - **Eval harness:** 75 fault scenarios (misdirected alerts, subtle faults, multi-fault, traps, slow burns) run against the live Docker Compose stack under load, graded on root cause, remediation, and unsafe actions against a rule-based baseline.
 - **Observability:** 7 Prometheus alert rules, a Grafana golden-signals dashboard, k6 load tests with SLO thresholds, and a Spring Boot port of the orders service.
 - **CI:** tests, an eval gated at 80% accuracy, Docker builds, and Trivy image scanning on every push.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/ai-sre-agent
+
+---
+
+### SpinCheck
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+Checks the numbers companies quote about their earnings against what they filed with the SEC.
+It pulls each figure out of the CFO's written commentary, finds the official value for the same metric and period, and flags any that disagree.
+
+- **Measured on held-out quarters:** on 4 NVIDIA quarters set aside before tuning, it caught **204 of 214 planted errors** and raised no false alarms on 158 real claims.
+- **Limits, stated up front:** one company so far, written commentary rather than spoken calls, and scores from the rule-based extractor.
+
+📂 **GitHub:** https://github.com/JihanChowdhury334/earnings-call-checker
+
+---
+
+### Full-Stack Library Management Platform
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+A lending app for a library, with search, a waitlist and separate student, librarian and admin roles.
+Built with Next.js 16, PostgreSQL, Drizzle ORM and NextAuth.
+
+- **No double-booking:** when 20 borrowers race for the last copy, exactly one gets it. The database enforces it, and a test proves it.
+- **Faster search:** median time fell from 11.9 to 2.0 ms on 5,000 seeded books, with an index chosen from query plans.
+- **Tested end to end:** tests run against a real PostgreSQL and in a real browser, with an OpenAPI description of the API.
+
+📂 **GitHub:** https://github.com/JihanChowdhury334/nextjs-libary-platform
 
 ---
 
@@ -113,8 +150,11 @@ The agent is paged with only the alert text, investigates through Prometheus met
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
-AI-powered League of Legends analytics platform analyzing year-long match histories to surface performance trends, weaknesses, and actionable insights.  
-Backend supports **200+ active users/month** and **1,000+ match records per player**, with SQL-backed aggregation and AI-generated reports.
+Turns a year of a League of Legends player's matches into statistics, a playstyle analysis and an AI-written season recap.
+
+- **Real match data:** about **200 unique players analysed in one month**.
+- **Backend:** loads 1,000+ matches per player from a rate-limited API, then fetches only new ones on later visits.
+- **Team of three:** I led the project and built the backend and the AI recap.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/League-Insights-AI
 
@@ -128,22 +168,6 @@ Backend supports **200+ active users/month** and **1,000+ match records per play
   <img src="https://img.shields.io/badge/Unix-000000?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-Production-ready e-commerce database system with a normalized relational schema (**11 tables, 3NF/BCNF**), full CRUD workflows, and advanced SQL analytics using JOINs, subqueries, and aggregations.  
-Automated deployment and data seeding using Unix scripts.
+A database course project: an **11-table** Oracle schema with constraints and reporting views, a PHP interface to add, edit, search and delete records, and shell scripts that build and fill the database.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/E-Commerce-DBMS
-
----
-
-### Full-Stack Library Management Platform
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-Full-stack library management system with real-time availability tracking, role-based authentication, and optimized search workflows.  
-Built with Next.js 15, PostgreSQL, Drizzle ORM, and NextAuth; deployed on Vercel.
-
-📂 **GitHub:** https://github.com/JihanChowdhury334/nextjs-libary-platform
