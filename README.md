@@ -131,7 +131,7 @@ It pulls each figure out of the CFO's written commentary, finds the official val
 </p>
 
 A lending app for a library, with search, a waitlist and separate student, librarian and admin roles.
-Built with Next.js 16, PostgreSQL, Drizzle ORM and NextAuth.
+Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
 
 - **No double-booking:** when 20 borrowers race for the last copy, exactly one gets it. The database enforces it, and a test proves it.
 - **Faster search:** median time fell from 11.9 to 2.0 ms on 5,000 seeded books, with an index chosen from query plans.
