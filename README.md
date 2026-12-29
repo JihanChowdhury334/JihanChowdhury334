@@ -122,7 +122,7 @@ It pulls each figure out of the CFO's written commentary, finds the official val
 
 ---
 
-### Full-Stack Library Management Platform
+### Front Row, Event Ticketing Platform
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
@@ -130,11 +130,11 @@ It pulls each figure out of the CFO's written commentary, finds the official val
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-A lending app for a library, with search, a waitlist and separate student, librarian and admin roles.
-Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
+Tickets for events with limited seats, with search, a waitlist and separate attendee, organizer and admin roles.
+It began as a library lending app in October 2025 and was redesigned in December 2026. Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
 
-- **No double-booking:** when 20 borrowers race for the last copy, exactly one gets it. The database enforces it, and a test proves it.
-- **Faster search:** median time fell from 11.9 to 2.0 ms on 5,000 seeded books, with an index chosen from query plans.
+- **No double-booking:** when 20 people race for the last seat, exactly one gets it. The database enforces it, and a test proves it.
+- **Faster search:** median time fell from 11.1 to 2.5 ms on 5,000 sample events, with an index chosen from query plans.
 - **Tested end to end:** tests run against a real PostgreSQL and in a real browser, with an OpenAPI description of the API.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/nextjs-libary-platform
