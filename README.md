@@ -2,7 +2,7 @@
 
 <p align="center">
   I build AI tools, automation and full-stack apps, and I test them against the ways they fail.<br/>
-  AI Engineer Intern at Hitachi since February 2026. Looking for 2027 software, AI and automation engineering internships.
+  Previously AI Engineer Intern at Hitachi (February to December 2026). Looking for 2027 software, AI and automation engineering internships.
 </p>
 
 <p align="center">
@@ -130,14 +130,17 @@ It pulls each figure out of the CFO's written commentary, finds the official val
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
+> **Formerly my Library Platform.** It began as a library lending app in October 2025, and I redesigned it as event ticketing in December 2026.
+
 Tickets for events with limited seats, with search, a waitlist and separate attendee, organizer and admin roles.
-It began as a library lending app in October 2025 and was redesigned in December 2026. Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
+Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
 
 - **No double-booking:** when 20 people race for the last seat, exactly one gets it. The database enforces it, and a test proves it.
 - **Faster search:** median time fell from 11.1 to 2.5 ms on 5,000 sample events, with an index chosen from query plans.
 - **Tested end to end:** tests run against a real PostgreSQL and in a real browser, with an OpenAPI description of the API.
 
-📂 **GitHub:** https://github.com/JihanChowdhury334/nextjs-libary-platform
+🌐 **Live:** https://nextjs-university-library-ten.vercel.app<br/>
+📂 **GitHub:** https://github.com/JihanChowdhury334/front-row-ticketing
 
 ---
 
