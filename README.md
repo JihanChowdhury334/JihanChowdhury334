@@ -139,6 +139,7 @@ Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
 - **Faster search:** median time fell from 11.1 to 2.5 ms on 5,000 sample events, with an index chosen from query plans.
 - **Tested end to end:** tests run against a real PostgreSQL and in a real browser, with an OpenAPI description of the API.
 
+🌐 **Live:** https://nextjs-university-library-ten.vercel.app<br/>
 📂 **GitHub:** https://github.com/JihanChowdhury334/front-row-ticketing
 
 ---
