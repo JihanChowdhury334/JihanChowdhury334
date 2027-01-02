@@ -1,7 +1,12 @@
-<h1 align="center">Jihan Chowdhury — Computer Engineering @ TMU</h1>
+<p align="center">
+  <a href="https://jihan-portfolio-theta.vercel.app/">
+    <img src="assets/banner.svg" width="100%" alt="Jihan Chowdhury, AI Engineer Intern at Hitachi, February to December 2026. Animated replay of a recorded AI SRE Agent test run: the alert blames payments, the agent finds that users is down and restarts it, and orders goes from 64% to 0% errors. 95% correct on 37 test incidents, averaged over 3 runs." />
+  </a>
+</p>
+
+<h1 align="center">Jihan Chowdhury — Computer Software Engineering @ TMU</h1>
 
 <p align="center">
-  I build AI tools, automation and full-stack apps, and I test them against the ways they fail.<br/>
   Previously AI Engineer Intern at Hitachi (February to December 2026). Looking for 2027 software, AI and automation engineering internships.
 </p>
 
@@ -15,58 +20,11 @@
 
 ## Tech Stack
 
-<h3 align="center">Languages</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
-
-<h3 align="center">Frameworks & Libraries</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
-
-<h3 align="center">AI & Machine Learning</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
-
-<h3 align="center">Databases & Infrastructure</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux%20%2F%20Unix-FCC624?style=for-the-badge&logo=linux&logoColor=000000" />
-</p>
-
-<h3 align="center">Observability & DevOps</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasec&logoColor=white" />
-</p>
+**Languages:** Python, TypeScript, JavaScript, Java, C, C++, SQL, PHP<br/>
+**Frameworks:** Next.js, React, FastAPI, Flask, Node.js, Express.js, Spring Boot, TailwindCSS<br/>
+**AI and machine learning:** PyTorch, XGBoost, MLflow, Claude API, AWS Bedrock<br/>
+**Data and infrastructure:** PostgreSQL, MongoDB, Oracle SQL, Docker, Kubernetes, AWS, Linux/Unix<br/>
+**Monitoring and CI:** Prometheus, Grafana, k6, GitHub Actions, Trivy
 
 ---
 

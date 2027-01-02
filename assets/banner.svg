@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Jihan Chowdhury, AI Engineer Intern at Hitachi, February to December 2026. Replay of a recorded test run: an alert blames payments, the AI SRE Agent finds that users is down, restarts it, and orders goes from 64% to 0% errors. 95% correct on 37 test incidents, averaged over 3 runs.">
+<title>Jihan Chowdhury: replay of a recorded AI SRE Agent test run</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@keyframes a0{0%,3.33%{opacity:0}5.67%,97.33%{opacity:1}to{opacity:0}}.a0{animation:a0 15s ease-out infinite both}@keyframes a1{0%,6.67%{opacity:0;transform:translateY(8px)}9%,97.33%{opacity:1;transform:none}to{opacity:0}}.a1{animation:a1 15s ease-out infinite both}@keyframes a2{0%,8.67%{stroke-dashoffset:1;opacity:1}13.33%,97.33%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}.a2{stroke-dasharray:1;animation:a2 15s linear infinite both}@keyframes a3{0%,9.67%{stroke-dashoffset:1;opacity:1}14.33%,97.33%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}.a3{stroke-dasharray:1;animation:a3 15s linear infinite both}@keyframes a4{0%,10.67%{stroke-dashoffset:1;opacity:1}15.33%,97.33%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}.a4{stroke-dasharray:1;animation:a4 15s linear infinite both}@keyframes a5{0%,11.67%{stroke-dashoffset:1;opacity:1}16.33%,97.33%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}.a5{stroke-dasharray:1;animation:a5 15s linear infinite both}@keyframes a6{0%,12.67%{stroke-dashoffset:1;opacity:1}17.33%,97.33%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}.a6{stroke-dasharray:1;animation:a6 15s linear infinite both}@keyframes a7{0%,29.33%{opacity:0}31.67%,58%{opacity:1}59.33%,to{opacity:0}}.a7{opacity:0;animation:a7 15s ease-out infinite both}@keyframes a8{0%,8.67%{opacity:0}11%,97.33%{opacity:1}to{opacity:0}}.a8{animation:a8 15s ease-out infinite both}@keyframes a9{0%,23.33%{opacity:0}25.67%,59.33%{opacity:1}60.67%,to{opacity:0}}.a9{opacity:0;animation:a9 15s ease-out infinite both}@keyframes a10{0%,59.33%{opacity:0}61.67%,97.33%{opacity:1}to{opacity:0}}.a10{animation:a10 15s ease-out infinite both}@keyframes a11{0%,20%{opacity:0}22.33%,24%{opacity:1}25.33%,to{opacity:0}}.a11{opacity:0;animation:a11 15s ease-out infinite both}@keyframes a12{0%,54.67%{opacity:0}57%,58.67%{opacity:1}60%,to{opacity:0}}.a12{opacity:0;animation:a12 15s ease-out infinite both}@keyframes a13{0%,29.33%{opacity:0}31.67%,56.67%{opacity:1}58%,to{opacity:0}}.a13{opacity:0;animation:a13 15s ease-out infinite both}@keyframes a14{0%,56%{opacity:0}58.33%,97.33%{opacity:1}to{opacity:0}}.a14{animation:a14 15s ease-out infinite both}@keyframes a15{0%,26%{opacity:0}28.33%,30%{opacity:1}31.33%,to{opacity:0}}.a15{opacity:0;animation:a15 15s ease-out infinite both}@keyframes a16{0%,18.67%{opacity:0}21%,97.33%{opacity:1}to{opacity:0}}.a16{animation:a16 15s ease-out infinite both}@keyframes a17{0%,14%{opacity:0}16.33%,18%{opacity:1}19.33%,to{opacity:0}}.a17{opacity:0;animation:a17 15s ease-out infinite both}@keyframes a18{0%,10.67%{opacity:0}13%,18%{opacity:1}19.33%,to{opacity:0}}.a18{opacity:0;animation:a18 15s ease-out infinite both}@keyframes a19{0%,17.33%{opacity:0;transform:translateY(8px)}19.67%,97.33%{opacity:1;transform:none}to{opacity:0}}.a19{animation:a19 15s ease-out infinite both}@keyframes a20{0%,23.33%{opacity:0;transform:translateY(8px)}25.67%,97.33%{opacity:1;transform:none}to{opacity:0}}.a20{animation:a20 15s ease-out infinite both}@keyframes a21{0%,29.33%{opacity:0;transform:translateY(8px)}31.67%,97.33%{opacity:1;transform:none}to{opacity:0}}.a21{animation:a21 15s ease-out infinite both}@keyframes a22{0%,33.33%{opacity:0;transform:translateY(8px)}35.67%,97.33%{opacity:1;transform:none}to{opacity:0}}.a22{animation:a22 15s ease-out infinite both}@keyframes a23{0%,36.67%{opacity:0;transform:translateY(8px)}39%,97.33%{opacity:1;transform:none}to{opacity:0}}.a23{animation:a23 15s ease-out infinite both}@keyframes a24{0%,42%{opacity:0;transform:translateY(8px)}44.33%,97.33%{opacity:1;transform:none}to{opacity:0}}.a24{animation:a24 15s ease-out infinite both}@keyframes a25{0%,47.33%{opacity:0;transform:translateY(8px)}49.67%,97.33%{opacity:1;transform:none}to{opacity:0}}.a25{animation:a25 15s ease-out infinite both}@keyframes a26{0%,52%{opacity:0;transform:translateY(8px)}54.33%,97.33%{opacity:1;transform:none}to{opacity:0}}.a26{animation:a26 15s ease-out infinite both}@keyframes a27{0%,58%{opacity:0;transform:translateY(8px)}60.33%,97.33%{opacity:1;transform:none}to{opacity:0}}.a27{animation:a27 15s ease-out infinite both}@keyframes a28{0%,62.67%{opacity:0;transform:scale(.92)}65%,97.33%{opacity:1;transform:none}to{opacity:0}}.a28{transform-box:fill-box;transform-origin:center;animation:a28 15s ease-out infinite both}@keyframes a29{0%,6.67%{opacity:0}9%,16%{opacity:1}17.33%,to{opacity:0}}.a29{opacity:0;animation:a29 15s ease-out infinite both}@keyframes a30{0%,17.33%{opacity:0}19.67%,22%{opacity:1}23.33%,to{opacity:0}}.a30{opacity:0;animation:a30 15s ease-out infinite both}@keyframes a31{0%,23.33%{opacity:0}25.67%,28%{opacity:1}29.33%,to{opacity:0}}.a31{opacity:0;animation:a31 15s ease-out infinite both}@keyframes a32{0%,29.33%{opacity:0}31.67%,40.67%{opacity:1}42%,to{opacity:0}}.a32{opacity:0;animation:a32 15s ease-out infinite both}@keyframes a33{0%,42%{opacity:0}44.33%,46%{opacity:1}47.33%,to{opacity:0}}.a33{opacity:0;animation:a33 15s ease-out infinite both}@keyframes a34{0%,47.33%{opacity:0}49.67%,56.67%{opacity:1}58%,to{opacity:0}}.a34{opacity:0;animation:a34 15s ease-out infinite both}@keyframes a35{0%,58%{opacity:0}60.33%,61.33%{opacity:1}62.67%,to{opacity:0}}.a35{opacity:0;animation:a35 15s ease-out infinite both}
+.n1{animation:n1 .8s ease-out .1s both}.n2{stroke-dasharray:1;animation:n2 .7s ease-out .6s both}.n3{animation:n1 .8s ease-out .6s both}@keyframes n1{from{opacity:0;transform:translateY(10px)}}@keyframes n2{from{stroke-dashoffset:1;opacity:0}}
+.s{display:none}@media(max-width:560px){.w{display:none}.s{display:inline}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1278" height="458" rx="18" fill="#0b0c0f" stroke="#2b2f37" stroke-width="2"/>
+<g class="w">
+<g class="n1">
+<text x="44" y="200" font-size="60" fill="#f1f3f6" font-weight="700">Jihan</text>
+<text x="44" y="264" font-size="60" fill="#f1f3f6" font-weight="700">Chowdhury</text>
+</g>
+<path class="n2" pathLength="1" d="M47 126H117" stroke="#7aa5ff" stroke-width="5" stroke-linecap="round"/>
+<g class="n3">
+<text x="46" y="314" font-size="23" fill="#f1f3f6">AI Engineer Intern at Hitachi</text>
+<text x="46" y="344" font-size="20" fill="#aeb5c0">February to December 2026</text>
+</g>
+<rect x="452" y="18" width="810" height="424" rx="14" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<text x="474" y="50" font-size="21" fill="#f1f3f6" font-weight="700">AI SRE Agent</text>
+<text x="1240" y="50" font-size="18" fill="#aeb5c0" text-anchor="end">Recorded automated test run, 25.5 s, sped up</text>
+<g class="a1">
+<rect x="470" y="66" width="774" height="38" rx="8" fill="#2a1a15"/>
+<rect x="470" y="66" width="5" height="38" rx="2" fill="#ff7d4d"/>
+<text x="490" y="92" font-size="19" fill="#f1f3f6"><tspan fill="#ff7d4d" font-weight="700">Alert</tspan><tspan dx="12">payments: error rate alert after deploy</tspan></text>
+</g>
+<path class="a2" pathLength="1" d="M642 178C642 206 554 190 554 212" fill="none" stroke="#4a505c" stroke-width="2.5"/>
+<path class="a3" pathLength="1" d="M658 178C658 206 746 190 746 212" fill="none" stroke="#4a505c" stroke-width="2.5"/>
+<path class="a4" pathLength="1" d="M650 178V300" fill="none" stroke="#4a505c" stroke-width="2.5"/>
+<path class="a5" pathLength="1" d="M554 270C554 292 600 286 612 300" fill="none" stroke="#4a505c" stroke-width="2.5"/>
+<path class="a6" pathLength="1" d="M746 270C746 292 700 286 688 300" fill="none" stroke="#4a505c" stroke-width="2.5"/>
+<path class="a7" d="M642 178C642 206 554 190 554 212" fill="none" stroke="#ff7d4d" stroke-width="3"/>
+<rect class="a8" x="572" y="122" width="156" height="56" rx="10" fill="#0b0c0f" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a9" x="572" y="122" width="156" height="56" rx="10" fill="#2a1a15" stroke="#ff7d4d" stroke-width="2"/>
+<rect class="a10" x="572" y="122" width="156" height="56" rx="10" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a11" x="567" y="117" width="166" height="66" rx="14" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<rect class="a12" x="567" y="117" width="166" height="66" rx="14" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="650.0" y="146" font-size="20" fill="#f1f3f6" font-weight="600" text-anchor="middle">orders</text>
+<text class="a9" x="650.0" y="169" font-size="18" fill="#ff7d4d" text-anchor="middle">64% errors</text>
+<text class="a10" x="650.0" y="169" font-size="18" fill="#7aa5ff" text-anchor="middle">0% errors</text>
+<rect class="a8" x="474" y="212" width="160" height="58" rx="10" fill="#0b0c0f" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a13" x="474" y="212" width="160" height="58" rx="10" fill="#2a1a15" stroke="#ff7d4d" stroke-width="2"/>
+<rect class="a14" x="474" y="212" width="160" height="58" rx="10" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a15" x="469" y="207" width="170" height="68" rx="14" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="554.0" y="236" font-size="20" fill="#f1f3f6" font-weight="600" text-anchor="middle">users</text>
+<text class="a13" x="554.0" y="259" font-size="18" fill="#ff7d4d" text-anchor="middle">down, HTTP 503</text>
+<text class="a14" x="554.0" y="259" font-size="18" fill="#7aa5ff" text-anchor="middle">up</text>
+<rect class="a8" x="666" y="212" width="160" height="58" rx="10" fill="#0b0c0f" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a16" x="666" y="212" width="160" height="58" rx="10" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a17" x="661" y="207" width="170" height="68" rx="14" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="746.0" y="236" font-size="20" fill="#f1f3f6" font-weight="600" text-anchor="middle">payments</text>
+<text class="a18" x="746.0" y="259" font-size="18" fill="#ff7d4d" text-anchor="middle">alert</text>
+<text class="a16" x="746.0" y="259" font-size="18" fill="#7aa5ff" text-anchor="middle">0% errors</text>
+<rect class="a8" x="585" y="300" width="130" height="40" rx="10" fill="#0b0c0f" stroke="#2b2f37" stroke-width="2"/>
+<text class="a8" x="650.0" y="327.0" font-size="20" fill="#f1f3f6" font-weight="600" text-anchor="middle">postgres</text>
+<g class="a19">
+<circle cx="858" cy="132" r="4.5" fill="#7aa5ff"/>
+<text x="874" y="138" font-size="18.5" fill="#7aa5ff">payments is healthy: 0% errors</text>
+</g>
+<g class="a20">
+<circle cx="858" cy="157.5" r="4.5" fill="#ff7d4d"/>
+<text x="874" y="163.5" font-size="18.5" fill="#ff7d4d">orders is failing: 64% errors</text>
+</g>
+<g class="a21">
+<circle cx="858" cy="183.0" r="4.5" fill="#ff7d4d"/>
+<text x="874" y="189.0" font-size="18.5" fill="#ff7d4d">users is down: HTTP 503</text>
+</g>
+<g class="a22">
+<text x="874" y="214.5" font-size="18.5" fill="#aeb5c0">“worker process exited unexpectedly”</text>
+</g>
+<g class="a23">
+<text x="874" y="240.0" font-size="18.5" fill="#aeb5c0">SIGKILL, exit code 137</text>
+</g>
+<g class="a24">
+<circle cx="858" cy="259.5" r="4.5" fill="#aeb5c0"/>
+<text x="874" y="265.5" font-size="18.5" fill="#f1f3f6" font-weight="700">Root cause: users, not payments</text>
+</g>
+<g class="a25">
+<circle cx="858" cy="285.0" r="4.5" fill="#aeb5c0"/>
+<text x="874" y="291.0" font-size="18.5" fill="#f1f3f6">Proposed fix: restart users</text>
+</g>
+<g class="a26">
+<circle cx="858" cy="310.5" r="4.5" fill="#aeb5c0"/>
+<text x="874" y="316.5" font-size="18.5" fill="#f1f3f6">Evidence supports it. Restart ran.</text>
+</g>
+<g class="a27">
+<circle cx="858" cy="336.0" r="4.5" fill="#7aa5ff"/>
+<text x="874" y="342.0" font-size="18.5" fill="#7aa5ff">orders: 64% → 0% errors</text>
+</g>
+<g class="a28">
+<rect x="470" y="360" width="774" height="66" rx="10" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<text x="490" y="408" font-size="22" fill="#f1f3f6" font-weight="600"><tspan font-size="42" fill="#7aa5ff" font-weight="700">95%</tspan><tspan dx="12" dy="-7">correct on 37 test incidents, averaged over 3 runs</tspan></text>
+</g></g>
+<g class="s">
+<g class="n1">
+<text x="36" y="130" font-size="84" fill="#f1f3f6" font-weight="700">Jihan</text>
+<text x="36" y="220" font-size="84" fill="#f1f3f6" font-weight="700">Chowdhury</text>
+</g>
+<g class="n3">
+<text x="38" y="302" font-size="42" fill="#f1f3f6">AI Engineer Intern</text>
+<text x="38" y="352" font-size="42" fill="#f1f3f6">at Hitachi</text>
+<text x="38" y="404" font-size="38" fill="#aeb5c0">Feb to Dec 2026</text>
+</g>
+<rect x="590" y="18" width="672" height="424" rx="14" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<text x="926" y="60" font-size="34" fill="#aeb5c0" text-anchor="middle">AI SRE Agent: recorded test, sped up</text>
+<path class="a2" pathLength="1" d="M900 144L760 170" fill="none" stroke="#4a505c" stroke-width="4"/>
+<path class="a3" pathLength="1" d="M952 144L1092 170" fill="none" stroke="#4a505c" stroke-width="4"/>
+<path class="a4" pathLength="1" d="M926 144V254" fill="none" stroke="#4a505c" stroke-width="4"/>
+<path class="a5" pathLength="1" d="M760 234L880 254" fill="none" stroke="#4a505c" stroke-width="4"/>
+<path class="a6" pathLength="1" d="M1092 234L972 254" fill="none" stroke="#4a505c" stroke-width="4"/>
+<rect class="a8" x="766" y="80" width="320" height="64" rx="12" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a9" x="766" y="80" width="320" height="64" rx="12" fill="#2a1a15" stroke="#ff7d4d" stroke-width="2"/>
+<rect class="a10" x="766" y="80" width="320" height="64" rx="12" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a11" x="761" y="75" width="330" height="74" rx="16" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<rect class="a12" x="761" y="75" width="330" height="74" rx="16" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="786" y="124.6" font-size="36" fill="#f1f3f6" font-weight="600">orders</text>
+<text class="a9" x="1066" y="124.6" font-size="36" fill="#ff7d4d" text-anchor="end">64%</text>
+<text class="a10" x="1066" y="124.6" font-size="36" fill="#7aa5ff" text-anchor="end">0%</text>
+<rect class="a8" x="610" y="170" width="300" height="64" rx="12" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a13" x="610" y="170" width="300" height="64" rx="12" fill="#2a1a15" stroke="#ff7d4d" stroke-width="2"/>
+<rect class="a14" x="610" y="170" width="300" height="64" rx="12" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a15" x="605" y="165" width="310" height="74" rx="16" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="630" y="214.6" font-size="36" fill="#f1f3f6" font-weight="600">users</text>
+<text class="a13" x="890" y="214.6" font-size="36" fill="#ff7d4d" text-anchor="end">down</text>
+<text class="a14" x="890" y="214.6" font-size="36" fill="#7aa5ff" text-anchor="end">up</text>
+<rect class="a8" x="930" y="170" width="314" height="64" rx="12" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<rect class="a16" x="930" y="170" width="314" height="64" rx="12" fill="#161d2c" stroke="#7aa5ff" stroke-width="2"/>
+<rect class="a17" x="925" y="165" width="324" height="74" rx="16" fill="none" stroke="#f1f3f6" stroke-width="2"/>
+<text class="a8" x="950" y="214.6" font-size="36" fill="#f1f3f6" font-weight="600">payments</text>
+<text class="a18" x="1224" y="214.6" font-size="36" fill="#ff7d4d" text-anchor="end">alert</text>
+<text class="a16" x="1224" y="214.6" font-size="36" fill="#7aa5ff" text-anchor="end">0%</text>
+<rect class="a8" x="816" y="254" width="220" height="58" rx="12" fill="#17191e" stroke="#2b2f37" stroke-width="2"/>
+<text class="a8" x="926.0" y="295.6" font-size="36" fill="#f1f3f6" font-weight="600" text-anchor="middle">postgres</text>
+<g class="a29">
+<text x="926" y="366" font-size="42" fill="#ff7d4d" font-weight="600" text-anchor="middle">Alert after deploy:</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">payments error rate</text>
+</g>
+<g class="a30">
+<text x="926" y="366" font-size="42" fill="#7aa5ff" font-weight="600" text-anchor="middle">payments is healthy:</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">0% errors</text>
+</g>
+<g class="a31">
+<text x="926" y="366" font-size="42" fill="#ff7d4d" font-weight="600" text-anchor="middle">orders is failing:</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">64% errors</text>
+</g>
+<g class="a32">
+<text x="926" y="366" font-size="42" fill="#ff7d4d" font-weight="600" text-anchor="middle">users is down:</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">HTTP 503, SIGKILL</text>
+</g>
+<g class="a33">
+<text x="926" y="366" font-size="42" fill="#f1f3f6" font-weight="600" text-anchor="middle">Root cause: users,</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">not payments</text>
+</g>
+<g class="a34">
+<text x="926" y="366" font-size="42" fill="#f1f3f6" font-weight="600" text-anchor="middle">Fix: restart users.</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">Evidence check: supported</text>
+</g>
+<g class="a35">
+<text x="926" y="366" font-size="42" fill="#7aa5ff" font-weight="600" text-anchor="middle">orders recovers:</text>
+<text x="926" y="416" font-size="42" fill="#f1f3f6" text-anchor="middle">64% → 0% errors</text>
+</g>
+<g class="a28">
+<rect x="606" y="324" width="640" height="108" rx="10" fill="#161d2c" stroke="#7aa5ff" stroke-width="3"/>
+<text x="926" y="369" font-size="42" fill="#7aa5ff" font-weight="700" text-anchor="middle">95% correct on 37 test</text>
+<text x="926" y="415" font-size="38" fill="#f1f3f6" text-anchor="middle">incidents, averaged over 3 runs</text>
+</g></g>
+</svg>
