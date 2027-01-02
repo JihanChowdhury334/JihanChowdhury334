@@ -12,123 +12,164 @@
 
 <p align="center">
   <a href="https://jihan-portfolio-theta.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/jihanchowdhury334/">LinkedIn</a> ·
-  <a href="https://github.com/JihanChowdhury334">GitHub</a>
+  <a href="https://www.linkedin.com/in/jihanchowdhury334/">LinkedIn</a>
 </p>
 
 ---
 
 ## Tech Stack
 
-**Languages:** Python, TypeScript, JavaScript, Java, C, C++, SQL, PHP<br/>
-**Frameworks:** Next.js, React, FastAPI, Flask, Node.js, Express.js, Spring Boot, TailwindCSS<br/>
-**AI and machine learning:** PyTorch, XGBoost, MLflow, Claude API, AWS Bedrock<br/>
-**Data and infrastructure:** PostgreSQL, MongoDB, Oracle SQL, Docker, Kubernetes, AWS, Linux/Unix<br/>
-**Monitoring and CI:** Prometheus, Grafana, k6, GitHub Actions, Trivy
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge" alt="SQL" />
+</p>
+
+<h3 align="center">Web and Backend</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+</p>
+
+<h3 align="center">AI and Machine Learning</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" />
+</p>
+
+<h3 align="center">Data and Cloud</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<p align="center">
+  <b>Also:</b> JavaScript, C, C++, PHP, Node.js, Express.js, TailwindCSS, MLflow, MongoDB, Oracle SQL, Linux/Unix, Prometheus, Grafana, k6, Trivy
+</p>
 
 ---
 
 ## Featured Projects
 
+### Handoff
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+</p>
+
+A delivery app that matches orders to couriers on a live map. The city, orders and couriers are simulated.
+
+<p align="center">
+  <a href="https://github.com/JihanChowdhury334/handoff"><img src="https://raw.githubusercontent.com/JihanChowdhury334/handoff/main/docs/demo.gif" width="640" alt="Handoff demo: placing an order on the live map and watching a courier collect it" /></a>
+</p>
+
+- **Built for load:** handled **100 simulated orders per second** in tests with 2,000 simulated couriers.
+- **Faster deliveries:** cut average dinner-rush delivery time from **64 to 27 minutes** in simulation, compared with always serving the oldest order first.
+- **Survives a crash:** lost **none of 800 simulated orders** when a server crashed mid-test.
+
+📂 **GitHub:** https://github.com/JihanChowdhury334/handoff
+
+---
+
 ### AI SRE Agent
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
-An AI on-call engineer, tested against a microservice shop that breaks on purpose.
-Faults (memory leaks, CPU hogs, leaked DB connections, bad deploys, crashed services, a slow database) are injected into a users/orders/payments stack on Postgres.
-The agent is paged with only the alert text, investigates through Prometheus metrics, logs, deploy history and the dependency graph, finds the root cause, and proposes a restart, rollback or escalation that a human approves in the CLI or with `/approve` on a GitHub issue.
+An AI on-call engineer, tested against a small online shop that breaks on purpose. It gets only the alert, reads the metrics, logs and recent deploys, finds the cause and suggests a fix for a person to approve.
 
-- **Hybrid ML + LLM routing:** an autoencoder anomaly detector and an XGBoost root-cause classifier answer when confident and hand the rest to the LLM agent. The hybrid is right on about **35 of 37 held-out faults**, and took no unsafe action in the recorded run.
-- **Eval harness:** 75 fault scenarios (misdirected alerts, subtle faults, multi-fault, traps, slow burns) run against the live Docker Compose stack under load, graded on root cause, remediation, and unsafe actions against a rule-based baseline.
-- **Observability:** 7 Prometheus alert rules, a Grafana golden-signals dashboard, k6 load tests with SLO thresholds, and a Spring Boot port of the orders service.
-- **CI:** tests, an eval gated at 80% accuracy, Docker builds, and Trivy image scanning on every push.
+- **Finds the real cause:** **95% correct on 37 test incidents**, averaged over 3 runs.
+- **Checks before it acts:** each fix is checked against live system data before it can run.
+- **Full app around it:** a REST API and a React dashboard for approving fixes, with GitHub Actions testing every change.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/ai-sre-agent
-
----
-
-### SpinCheck
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-Checks the numbers companies quote about their earnings against what they filed with the SEC.
-It pulls each figure out of the CFO's written commentary, finds the official value for the same metric and period, and flags any that disagree.
-
-- **Measured on held-out quarters:** on 4 NVIDIA quarters set aside before tuning, it caught **204 of 214 planted errors** and raised no false alarms on 158 real claims.
-- **Limits, stated up front:** one company so far, written commentary rather than spoken calls, and scores from the rule-based extractor.
-
-📂 **GitHub:** https://github.com/JihanChowdhury334/earnings-call-checker
-
----
-
-### Front Row, Event Ticketing Platform
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-> **Formerly my Library Platform.** It began as a library lending app in October 2025, and I redesigned it as event ticketing in December 2026.
-
-Tickets for events with limited seats, with search, a waitlist and separate attendee, organizer and admin roles.
-Built with Next.js 15, PostgreSQL, Drizzle ORM and NextAuth.
-
-- **No double-booking:** when 20 people race for the last seat, exactly one gets it. The database enforces it, and a test proves it.
-- **Faster search:** median time fell from 11.1 to 2.5 ms on 5,000 sample events, with an index chosen from query plans.
-- **Tested end to end:** tests run against a real PostgreSQL and in a real browser, with an OpenAPI description of the API.
-
-🌐 **Live:** https://nextjs-university-library-ten.vercel.app<br/>
-📂 **GitHub:** https://github.com/JihanChowdhury334/front-row-ticketing
 
 ---
 
 ### League Insights AI
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
 </p>
 
 Turns a year of a League of Legends player's matches into statistics, a playstyle analysis and an AI-written season recap.
 
 - **Real match data:** about **200 unique players analysed in one month**.
-- **Backend:** loads 1,000+ matches per player from a rate-limited API, then fetches only new ones on later visits.
+- **Backend:** loads **1,000+ matches per player** from a rate-limited API, then fetches only new ones on later visits.
 - **Team of three:** I led the project and built the backend and the AI recap.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/League-Insights-AI
 
 ---
 
+### Front Row, Event Ticketing Platform
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+> **Formerly my Library Platform.** It began as a library lending app in October 2025, and I redesigned it as event ticketing in December 2026.
+
+Tickets for events with limited seats, with search, a waitlist and separate attendee, organizer and admin roles.
+
+- **No double-booking:** when 20 people race for the last seat, **exactly one gets it**.
+- **Faster search:** median time fell from **11.1 to 2.5 ms** on 5,000 sample events.
+
+🌐 **Live:** https://nextjs-university-library-ten.vercel.app<br/>
+📂 **GitHub:** https://github.com/JihanChowdhury334/front-row-ticketing
+
+---
+
+### SpinCheck
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+Checks the numbers in NVIDIA's written earnings commentary against what it filed with the SEC, and flags any that disagree.
+
+- **Catches errors:** found **204 of 214 planted errors** on 4 quarters set aside for testing, with no false alarms on 158 real claims.
+
+📂 **GitHub:** https://github.com/JihanChowdhury334/earnings-call-checker
+
+---
+
 ### E-Commerce DBMS
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unix-000000?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL" />
+  <img src="https://img.shields.io/badge/Unix-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Unix" />
 </p>
 
-A database course project: an **11-table** Oracle schema with constraints and reporting views, a PHP interface to add, edit, search and delete records, and shell scripts that build and fill the database.
+A database course project: an **11-table** Oracle schema, a PHP interface to add, edit, search and delete records, and shell scripts that build and fill the database.
 
 📂 **GitHub:** https://github.com/JihanChowdhury334/E-Commerce-DBMS
